@@ -1,6 +1,6 @@
 # Casos de prueba – clase Integer (EPD-4, Problema 1)
 
-Issue relacionado: #N  ·  Milestone: EPD-4  ·  Rama: `test-integer`
+Issue relacionado: #6  ·  Milestone: EPD-4  ·  Rama: `test-integer`
 Clase de test: `EPD-4/P1/src/test/java/es/upo/cal/IntegerTest.java` (TestNG)
 
 | ID | Método probado | Pasos | Resultado esperado |
